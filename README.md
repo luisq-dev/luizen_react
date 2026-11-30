@@ -9,6 +9,26 @@
 
 Este proyecto tiene como objetivo crear una API para interactuar con la web de anime, AnimeFLV de forma sencilla y automatizada.
 
+## App móvil Luizen 📱
+
+La app de anime **Luizen** vive en [`movil/`](./movil) y consume esta API. Está
+hecha con Expo SDK 57 y Expo Router.
+
+```bash
+# Terminal 1: API en http://localhost:8080
+npm install --ignore-scripts --legacy-peer-deps
+npm run api
+
+# Terminal 2: app móvil
+cd movil
+npm install
+npx expo start
+```
+
+Escanea el QR con Expo Go y abre la app. Consulta la
+[guía de la app](./movil/README.md) para la conexión con la API, el modo local y
+los comandos disponibles.
+
 ## Motivación del proyecto 🦾
 
 Como seguidor del anime y activo usuario de esta web, me he visto en más de una ocasión refrescando una y otra vez la página para ver si había salido ya un nuevo capítulo de cualquiera fuera la serie que seguía en ese momento o pasando por 4 links diferentes para descargar algún capítulo.

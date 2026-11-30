@@ -1,0 +1,732 @@
+{
+  "series": [
+    {
+      "titulo": "Fairy Tail",
+      "titulo_original": "FAIRY TAIL",
+      "descripcion": "Natsu, un mago criado por un dragón, forma equipo con Lucy en el gremio Fairy Tail, donde cada misión termina en aventuras, magia y destrozos.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b6702-KI4qgSMyI8Pm.png",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/6702-VSHyctSAeUBS.jpg",
+      "link": "https://www3.animeflv.net/anime/fairy-tail",
+      "anio": 2009,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Comedia"
+      ],
+      "episodios": 175,
+      "estado": "Finalizado",
+      "puntuacion": 7.2,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/fairy-tail-1",
+        "2": "https://www3.animeflv.net/ver/fairy-tail-2",
+        "3": "https://www3.animeflv.net/ver/fairy-tail-3",
+        "4": "https://www3.animeflv.net/ver/fairy-tail-4",
+        "5": "https://www3.animeflv.net/ver/fairy-tail-5",
+        "6": "https://www3.animeflv.net/ver/fairy-tail-6",
+        "7": "https://www3.animeflv.net/ver/fairy-tail-7",
+        "8": "https://www3.animeflv.net/ver/fairy-tail-8",
+        "9": "https://www3.animeflv.net/ver/fairy-tail-9",
+        "10": "https://www3.animeflv.net/ver/fairy-tail-10",
+        "11": "https://www3.animeflv.net/ver/fairy-tail-11",
+        "12": "https://www3.animeflv.net/ver/fairy-tail-12"
+      }
+    },
+    {
+      "titulo": "Boku no Hero Academia",
+      "descripcion": "En un mundo donde casi todos tienen superpoderes, Izuku Midoriya nace sin ninguno y sueña con convertirse en el héroe número uno.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21459-nYh85uj2Fuwr.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21459-yeVkolGKdGUV.jpg",
+      "link": "https://www3.animeflv.net/anime/boku-no-hero-academia-2016",
+      "anio": 2016,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Comedia"
+      ],
+      "episodios": 13,
+      "estado": "Finalizado",
+      "puntuacion": 7.6,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/boku-no-hero-academia-2016-1",
+        "2": "https://www3.animeflv.net/ver/boku-no-hero-academia-2016-2",
+        "3": "https://www3.animeflv.net/ver/boku-no-hero-academia-2016-3",
+        "4": "https://www3.animeflv.net/ver/boku-no-hero-academia-2016-4",
+        "5": "https://www3.animeflv.net/ver/boku-no-hero-academia-2016-5",
+        "6": "https://www3.animeflv.net/ver/boku-no-hero-academia-2016-6",
+        "7": "https://www3.animeflv.net/ver/boku-no-hero-academia-2016-7",
+        "8": "https://www3.animeflv.net/ver/boku-no-hero-academia-2016-8",
+        "9": "https://www3.animeflv.net/ver/boku-no-hero-academia-2016-9",
+        "10": "https://www3.animeflv.net/ver/boku-no-hero-academia-2016-10",
+        "11": "https://www3.animeflv.net/ver/boku-no-hero-academia-2016-11",
+        "12": "https://www3.animeflv.net/ver/boku-no-hero-academia-2016-12"
+      }
+    },
+    {
+      "titulo": "Naruto",
+      "titulo_original": "NARUTO",
+      "descripcion": "Naruto Uzumaki, un ninja hiperactivo con un demonio sellado en su interior, busca ganarse el reconocimiento de su aldea y cumplir su sueño de ser Hokage.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20-dE6UHbFFg1A5.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20-HHxhPj5JD13a.jpg",
+      "link": "https://www3.animeflv.net/anime/naruto",
+      "anio": 2002,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Comedia"
+      ],
+      "episodios": 220,
+      "estado": "Finalizado",
+      "puntuacion": 8,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/naruto-1",
+        "2": "https://www3.animeflv.net/ver/naruto-2",
+        "3": "https://www3.animeflv.net/ver/naruto-3",
+        "4": "https://www3.animeflv.net/ver/naruto-4",
+        "5": "https://www3.animeflv.net/ver/naruto-5",
+        "6": "https://www3.animeflv.net/ver/naruto-6",
+        "7": "https://www3.animeflv.net/ver/naruto-7",
+        "8": "https://www3.animeflv.net/ver/naruto-8",
+        "9": "https://www3.animeflv.net/ver/naruto-9",
+        "10": "https://www3.animeflv.net/ver/naruto-10",
+        "11": "https://www3.animeflv.net/ver/naruto-11",
+        "12": "https://www3.animeflv.net/ver/naruto-12"
+      }
+    },
+    {
+      "titulo": "One Piece",
+      "titulo_original": "ONE PIECE",
+      "descripcion": "Monkey D. Luffy y su tripulación surcan los mares en busca del tesoro legendario One Piece para convertirlo en el Rey de los Piratas.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21-wf37VakJmZqs.jpg",
+      "link": "https://www3.animeflv.net/anime/one-piece",
+      "anio": 1999,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Comedia"
+      ],
+      "estado": "En emisión",
+      "puntuacion": 8.7,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/one-piece-1",
+        "2": "https://www3.animeflv.net/ver/one-piece-2",
+        "3": "https://www3.animeflv.net/ver/one-piece-3",
+        "4": "https://www3.animeflv.net/ver/one-piece-4",
+        "5": "https://www3.animeflv.net/ver/one-piece-5",
+        "6": "https://www3.animeflv.net/ver/one-piece-6",
+        "7": "https://www3.animeflv.net/ver/one-piece-7",
+        "8": "https://www3.animeflv.net/ver/one-piece-8",
+        "9": "https://www3.animeflv.net/ver/one-piece-9",
+        "10": "https://www3.animeflv.net/ver/one-piece-10",
+        "11": "https://www3.animeflv.net/ver/one-piece-11",
+        "12": "https://www3.animeflv.net/ver/one-piece-12"
+      },
+      "episodios": 1100
+    },
+    {
+      "titulo": "Shingeki no Kyojin",
+      "descripcion": "La humanidad sobrevive entre murallas para protegerse de los titanes. Eren jurará acabar con todos ellos tras perderlo todo.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16498-buvcRTBx4NSm.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/16498-8jpFCOcDmneX.jpg",
+      "link": "https://www3.animeflv.net/anime/shingeki-no-kyojin",
+      "anio": 2013,
+      "generos": [
+        "Acción",
+        "Drama",
+        "Fantasía"
+      ],
+      "episodios": 25,
+      "estado": "Finalizado",
+      "puntuacion": 8.5,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/shingeki-no-kyojin-1",
+        "2": "https://www3.animeflv.net/ver/shingeki-no-kyojin-2",
+        "3": "https://www3.animeflv.net/ver/shingeki-no-kyojin-3",
+        "4": "https://www3.animeflv.net/ver/shingeki-no-kyojin-4",
+        "5": "https://www3.animeflv.net/ver/shingeki-no-kyojin-5",
+        "6": "https://www3.animeflv.net/ver/shingeki-no-kyojin-6",
+        "7": "https://www3.animeflv.net/ver/shingeki-no-kyojin-7",
+        "8": "https://www3.animeflv.net/ver/shingeki-no-kyojin-8",
+        "9": "https://www3.animeflv.net/ver/shingeki-no-kyojin-9",
+        "10": "https://www3.animeflv.net/ver/shingeki-no-kyojin-10",
+        "11": "https://www3.animeflv.net/ver/shingeki-no-kyojin-11",
+        "12": "https://www3.animeflv.net/ver/shingeki-no-kyojin-12"
+      }
+    },
+    {
+      "titulo": "Death Note",
+      "titulo_original": "DEATH NOTE",
+      "descripcion": "Light Yagami encuentra un cuaderno capaz de matar a quien nombre. Su cruzada contra el crimen desatará un duelo mental con el detective L.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1535-kUgkcrfOrkUM.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1535.jpg",
+      "link": "https://www3.animeflv.net/anime/death-note",
+      "anio": 2006,
+      "generos": [
+        "Misterio",
+        "Psicológico",
+        "Sobrenatural"
+      ],
+      "episodios": 37,
+      "estado": "Finalizado",
+      "puntuacion": 8.4,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/death-note-1",
+        "2": "https://www3.animeflv.net/ver/death-note-2",
+        "3": "https://www3.animeflv.net/ver/death-note-3",
+        "4": "https://www3.animeflv.net/ver/death-note-4",
+        "5": "https://www3.animeflv.net/ver/death-note-5",
+        "6": "https://www3.animeflv.net/ver/death-note-6",
+        "7": "https://www3.animeflv.net/ver/death-note-7",
+        "8": "https://www3.animeflv.net/ver/death-note-8",
+        "9": "https://www3.animeflv.net/ver/death-note-9",
+        "10": "https://www3.animeflv.net/ver/death-note-10",
+        "11": "https://www3.animeflv.net/ver/death-note-11",
+        "12": "https://www3.animeflv.net/ver/death-note-12"
+      }
+    },
+    {
+      "titulo": "Fullmetal Alchemist: Brotherhood",
+      "titulo_original": "Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST",
+      "descripcion": "Los hermanos Elric buscan la Piedra Filosofal para recuperar sus cuerpos, mientras descubren una conspiración que amenaza su país.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx5114-nSWCgQlmOMtj.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/5114-q0V5URebphSG.jpg",
+      "link": "https://www3.animeflv.net/anime/fullmetal-alchemist-brotherhood",
+      "anio": 2009,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Drama"
+      ],
+      "episodios": 64,
+      "estado": "Finalizado",
+      "puntuacion": 9,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/fullmetal-alchemist-brotherhood-1",
+        "2": "https://www3.animeflv.net/ver/fullmetal-alchemist-brotherhood-2",
+        "3": "https://www3.animeflv.net/ver/fullmetal-alchemist-brotherhood-3",
+        "4": "https://www3.animeflv.net/ver/fullmetal-alchemist-brotherhood-4",
+        "5": "https://www3.animeflv.net/ver/fullmetal-alchemist-brotherhood-5",
+        "6": "https://www3.animeflv.net/ver/fullmetal-alchemist-brotherhood-6",
+        "7": "https://www3.animeflv.net/ver/fullmetal-alchemist-brotherhood-7",
+        "8": "https://www3.animeflv.net/ver/fullmetal-alchemist-brotherhood-8",
+        "9": "https://www3.animeflv.net/ver/fullmetal-alchemist-brotherhood-9",
+        "10": "https://www3.animeflv.net/ver/fullmetal-alchemist-brotherhood-10",
+        "11": "https://www3.animeflv.net/ver/fullmetal-alchemist-brotherhood-11",
+        "12": "https://www3.animeflv.net/ver/fullmetal-alchemist-brotherhood-12"
+      }
+    },
+    {
+      "titulo": "Kimetsu no Yaiba",
+      "descripcion": "Tanjiro se une a los cazadores de demonios para vengar a su familia y encontrar la cura de su hermana Nezuko.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101922-WBsBl0ClmgYL.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101922-33MtJGsUSxga.jpg",
+      "link": "https://www3.animeflv.net/anime/kimetsu-no-yaiba",
+      "anio": 2019,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Drama"
+      ],
+      "episodios": 26,
+      "estado": "Finalizado",
+      "puntuacion": 8.2,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/kimetsu-no-yaiba-1",
+        "2": "https://www3.animeflv.net/ver/kimetsu-no-yaiba-2",
+        "3": "https://www3.animeflv.net/ver/kimetsu-no-yaiba-3",
+        "4": "https://www3.animeflv.net/ver/kimetsu-no-yaiba-4",
+        "5": "https://www3.animeflv.net/ver/kimetsu-no-yaiba-5",
+        "6": "https://www3.animeflv.net/ver/kimetsu-no-yaiba-6",
+        "7": "https://www3.animeflv.net/ver/kimetsu-no-yaiba-7",
+        "8": "https://www3.animeflv.net/ver/kimetsu-no-yaiba-8",
+        "9": "https://www3.animeflv.net/ver/kimetsu-no-yaiba-9",
+        "10": "https://www3.animeflv.net/ver/kimetsu-no-yaiba-10",
+        "11": "https://www3.animeflv.net/ver/kimetsu-no-yaiba-11",
+        "12": "https://www3.animeflv.net/ver/kimetsu-no-yaiba-12"
+      }
+    },
+    {
+      "titulo": "Jujutsu Kaisen",
+      "descripcion": "Yuji Itadori ingiere un dedo maldito y se une a la escuela de hechicería de Tokio para enfrentarse a los espíritus malditos.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113415-LHBAeoZDIsnF.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/113415-jQBSkxWAAk83.jpg",
+      "link": "https://www3.animeflv.net/anime/jujutsu-kaisen",
+      "anio": 2020,
+      "generos": [
+        "Acción",
+        "Drama",
+        "Sobrenatural"
+      ],
+      "episodios": 24,
+      "estado": "Finalizado",
+      "puntuacion": 8.4,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/jujutsu-kaisen-1",
+        "2": "https://www3.animeflv.net/ver/jujutsu-kaisen-2",
+        "3": "https://www3.animeflv.net/ver/jujutsu-kaisen-3",
+        "4": "https://www3.animeflv.net/ver/jujutsu-kaisen-4",
+        "5": "https://www3.animeflv.net/ver/jujutsu-kaisen-5",
+        "6": "https://www3.animeflv.net/ver/jujutsu-kaisen-6",
+        "7": "https://www3.animeflv.net/ver/jujutsu-kaisen-7",
+        "8": "https://www3.animeflv.net/ver/jujutsu-kaisen-8",
+        "9": "https://www3.animeflv.net/ver/jujutsu-kaisen-9",
+        "10": "https://www3.animeflv.net/ver/jujutsu-kaisen-10",
+        "11": "https://www3.animeflv.net/ver/jujutsu-kaisen-11",
+        "12": "https://www3.animeflv.net/ver/jujutsu-kaisen-12"
+      }
+    },
+    {
+      "titulo": "Chainsaw Man",
+      "descripcion": "Denji, un joven endeudado, se fusiona con su perro motosierra y pasa a cazar demonios para la Seguridad Pública.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx127230-DdP4vAdssLoz.png",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/127230-o8IRwCGVr9KW.jpg",
+      "link": "https://www3.animeflv.net/anime/chainsaw-man",
+      "anio": 2022,
+      "generos": [
+        "Acción",
+        "Drama",
+        "Terror"
+      ],
+      "episodios": 12,
+      "estado": "Finalizado",
+      "puntuacion": 8.3,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/chainsaw-man-1",
+        "2": "https://www3.animeflv.net/ver/chainsaw-man-2",
+        "3": "https://www3.animeflv.net/ver/chainsaw-man-3",
+        "4": "https://www3.animeflv.net/ver/chainsaw-man-4",
+        "5": "https://www3.animeflv.net/ver/chainsaw-man-5",
+        "6": "https://www3.animeflv.net/ver/chainsaw-man-6",
+        "7": "https://www3.animeflv.net/ver/chainsaw-man-7",
+        "8": "https://www3.animeflv.net/ver/chainsaw-man-8",
+        "9": "https://www3.animeflv.net/ver/chainsaw-man-9",
+        "10": "https://www3.animeflv.net/ver/chainsaw-man-10",
+        "11": "https://www3.animeflv.net/ver/chainsaw-man-11",
+        "12": "https://www3.animeflv.net/ver/chainsaw-man-12"
+      }
+    },
+    {
+      "titulo": "Spy x Family",
+      "titulo_original": "SPY×FAMILY",
+      "descripcion": "Un espía necesita una familia falsa para su misión; sin saberlo, su hija lee mentes y su esposa es una asesina.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx140960-Kb6R5nYQfjmP.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/140960-Z7xSvkRxHKfj.jpg",
+      "link": "https://www3.animeflv.net/anime/spy-x-family",
+      "anio": 2022,
+      "generos": [
+        "Acción",
+        "Comedia",
+        "Recuentos de la vida"
+      ],
+      "episodios": 12,
+      "estado": "Finalizado",
+      "puntuacion": 8.3,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/spy-x-family-1",
+        "2": "https://www3.animeflv.net/ver/spy-x-family-2",
+        "3": "https://www3.animeflv.net/ver/spy-x-family-3",
+        "4": "https://www3.animeflv.net/ver/spy-x-family-4",
+        "5": "https://www3.animeflv.net/ver/spy-x-family-5",
+        "6": "https://www3.animeflv.net/ver/spy-x-family-6",
+        "7": "https://www3.animeflv.net/ver/spy-x-family-7",
+        "8": "https://www3.animeflv.net/ver/spy-x-family-8",
+        "9": "https://www3.animeflv.net/ver/spy-x-family-9",
+        "10": "https://www3.animeflv.net/ver/spy-x-family-10",
+        "11": "https://www3.animeflv.net/ver/spy-x-family-11",
+        "12": "https://www3.animeflv.net/ver/spy-x-family-12"
+      }
+    },
+    {
+      "titulo": "Tokyo Ghoul",
+      "descripcion": "Tras un encuentro fatal, Ken Kaneki pasa a ser mitad ghoul y debe sobrevivir entre dos mundos que se odian.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b20605-k665mVkSug8D.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20605-RCJ7M71zLmrh.jpg",
+      "link": "https://www3.animeflv.net/anime/tokyo-ghoul",
+      "anio": 2014,
+      "generos": [
+        "Acción",
+        "Drama",
+        "Terror"
+      ],
+      "episodios": 12,
+      "estado": "Finalizado",
+      "puntuacion": 7.6,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/tokyo-ghoul-1",
+        "2": "https://www3.animeflv.net/ver/tokyo-ghoul-2",
+        "3": "https://www3.animeflv.net/ver/tokyo-ghoul-3",
+        "4": "https://www3.animeflv.net/ver/tokyo-ghoul-4",
+        "5": "https://www3.animeflv.net/ver/tokyo-ghoul-5",
+        "6": "https://www3.animeflv.net/ver/tokyo-ghoul-6",
+        "7": "https://www3.animeflv.net/ver/tokyo-ghoul-7",
+        "8": "https://www3.animeflv.net/ver/tokyo-ghoul-8",
+        "9": "https://www3.animeflv.net/ver/tokyo-ghoul-9",
+        "10": "https://www3.animeflv.net/ver/tokyo-ghoul-10",
+        "11": "https://www3.animeflv.net/ver/tokyo-ghoul-11",
+        "12": "https://www3.animeflv.net/ver/tokyo-ghoul-12"
+      }
+    },
+    {
+      "titulo": "Sword Art Online",
+      "descripcion": "Miles de jugadores quedan atrapados en un VRMMO donde morir en el juego significa morir de verdad. Kirito luchará por escapar.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11757-SxYDUzdr9rh2.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/11757-TlEEV9weG4Ag.jpg",
+      "link": "https://www3.animeflv.net/anime/sword-art-online",
+      "anio": 2012,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Fantasía"
+      ],
+      "episodios": 25,
+      "estado": "Finalizado",
+      "puntuacion": 7,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/sword-art-online-1",
+        "2": "https://www3.animeflv.net/ver/sword-art-online-2",
+        "3": "https://www3.animeflv.net/ver/sword-art-online-3",
+        "4": "https://www3.animeflv.net/ver/sword-art-online-4",
+        "5": "https://www3.animeflv.net/ver/sword-art-online-5",
+        "6": "https://www3.animeflv.net/ver/sword-art-online-6",
+        "7": "https://www3.animeflv.net/ver/sword-art-online-7",
+        "8": "https://www3.animeflv.net/ver/sword-art-online-8",
+        "9": "https://www3.animeflv.net/ver/sword-art-online-9",
+        "10": "https://www3.animeflv.net/ver/sword-art-online-10",
+        "11": "https://www3.animeflv.net/ver/sword-art-online-11",
+        "12": "https://www3.animeflv.net/ver/sword-art-online-12"
+      }
+    },
+    {
+      "titulo": "Steins;Gate",
+      "descripcion": "Un aprendiz de científico descubre que puede enviar mensajes al pasado y desata consecuencias que amenazan el tiempo.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx9253-tIUXF2gfU8Sg.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n9253-JIhmKgBKsWUN.jpg",
+      "link": "https://www3.animeflv.net/anime/steins-gate",
+      "anio": 2011,
+      "generos": [
+        "Drama",
+        "Psicológico",
+        "Ciencia ficción"
+      ],
+      "episodios": 24,
+      "estado": "Finalizado",
+      "puntuacion": 8.9,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/steins-gate-1",
+        "2": "https://www3.animeflv.net/ver/steins-gate-2",
+        "3": "https://www3.animeflv.net/ver/steins-gate-3",
+        "4": "https://www3.animeflv.net/ver/steins-gate-4",
+        "5": "https://www3.animeflv.net/ver/steins-gate-5",
+        "6": "https://www3.animeflv.net/ver/steins-gate-6",
+        "7": "https://www3.animeflv.net/ver/steins-gate-7",
+        "8": "https://www3.animeflv.net/ver/steins-gate-8",
+        "9": "https://www3.animeflv.net/ver/steins-gate-9",
+        "10": "https://www3.animeflv.net/ver/steins-gate-10",
+        "11": "https://www3.animeflv.net/ver/steins-gate-11",
+        "12": "https://www3.animeflv.net/ver/steins-gate-12"
+      }
+    },
+    {
+      "titulo": "One Punch Man",
+      "descripcion": "Saitama entrena hasta volverse tan fuerte que derrota a cualquier enemigo de un solo golpe, y ahora sufre por el aburrimiento.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21087-B5DHjqZ3kW4b.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21087-sHb9zUZFsHe1.jpg",
+      "link": "https://www3.animeflv.net/anime/one-punch-man",
+      "anio": 2015,
+      "generos": [
+        "Acción",
+        "Comedia",
+        "Ciencia ficción"
+      ],
+      "episodios": 12,
+      "estado": "Finalizado",
+      "puntuacion": 8.2,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/one-punch-man-1",
+        "2": "https://www3.animeflv.net/ver/one-punch-man-2",
+        "3": "https://www3.animeflv.net/ver/one-punch-man-3",
+        "4": "https://www3.animeflv.net/ver/one-punch-man-4",
+        "5": "https://www3.animeflv.net/ver/one-punch-man-5",
+        "6": "https://www3.animeflv.net/ver/one-punch-man-6",
+        "7": "https://www3.animeflv.net/ver/one-punch-man-7",
+        "8": "https://www3.animeflv.net/ver/one-punch-man-8",
+        "9": "https://www3.animeflv.net/ver/one-punch-man-9",
+        "10": "https://www3.animeflv.net/ver/one-punch-man-10",
+        "11": "https://www3.animeflv.net/ver/one-punch-man-11",
+        "12": "https://www3.animeflv.net/ver/one-punch-man-12"
+      }
+    },
+    {
+      "titulo": "Vinland Saga",
+      "titulo_original": "VINLAND SAGA",
+      "descripcion": "Thorfinn crece entre mercenarios vikingos con una sola meta: vengar a su padre. Un viaje sobre la guerra y la redención.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101348-2fhDFPCuMNiz.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101348-pivKKffCAwAY.jpg",
+      "link": "https://www3.animeflv.net/anime/vinland-saga",
+      "anio": 2019,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Drama"
+      ],
+      "episodios": 24,
+      "estado": "Finalizado",
+      "puntuacion": 8.7,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/vinland-saga-1",
+        "2": "https://www3.animeflv.net/ver/vinland-saga-2",
+        "3": "https://www3.animeflv.net/ver/vinland-saga-3",
+        "4": "https://www3.animeflv.net/ver/vinland-saga-4",
+        "5": "https://www3.animeflv.net/ver/vinland-saga-5",
+        "6": "https://www3.animeflv.net/ver/vinland-saga-6",
+        "7": "https://www3.animeflv.net/ver/vinland-saga-7",
+        "8": "https://www3.animeflv.net/ver/vinland-saga-8",
+        "9": "https://www3.animeflv.net/ver/vinland-saga-9",
+        "10": "https://www3.animeflv.net/ver/vinland-saga-10",
+        "11": "https://www3.animeflv.net/ver/vinland-saga-11",
+        "12": "https://www3.animeflv.net/ver/vinland-saga-12"
+      }
+    },
+    {
+      "titulo": "Bleach",
+      "titulo_original": "BLEACH",
+      "descripcion": "Ichigo Kurosaki obtiene poderes de shinigami y debe proteger a los vivos de los hollows mientras descubre su propio destino.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx269-d2GmRkJbMopq.png",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/269-08ar2HJOUAuL.jpg",
+      "link": "https://www3.animeflv.net/anime/bleach",
+      "anio": 2004,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Sobrenatural"
+      ],
+      "episodios": 366,
+      "estado": "Finalizado",
+      "puntuacion": 7.9,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/bleach-1",
+        "2": "https://www3.animeflv.net/ver/bleach-2",
+        "3": "https://www3.animeflv.net/ver/bleach-3",
+        "4": "https://www3.animeflv.net/ver/bleach-4",
+        "5": "https://www3.animeflv.net/ver/bleach-5",
+        "6": "https://www3.animeflv.net/ver/bleach-6",
+        "7": "https://www3.animeflv.net/ver/bleach-7",
+        "8": "https://www3.animeflv.net/ver/bleach-8",
+        "9": "https://www3.animeflv.net/ver/bleach-9",
+        "10": "https://www3.animeflv.net/ver/bleach-10",
+        "11": "https://www3.animeflv.net/ver/bleach-11",
+        "12": "https://www3.animeflv.net/ver/bleach-12"
+      }
+    },
+    {
+      "titulo": "Shigatsu wa Kimi no Uso",
+      "descripcion": "Un pianista que dejó de escuchar la música conoce a Kaori, una violinista que le devuelve las ganas de tocar.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20665-TLgkL8T8IRFd.png",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20665-j4kSsfhfkM24.jpg",
+      "link": "https://www3.animeflv.net/anime/shigatsu-wa-kimi-no-uso",
+      "anio": 2014,
+      "generos": [
+        "Drama",
+        "Música",
+        "Romance"
+      ],
+      "episodios": 22,
+      "estado": "Finalizado",
+      "puntuacion": 8.4,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/shigatsu-wa-kimi-no-uso-1",
+        "2": "https://www3.animeflv.net/ver/shigatsu-wa-kimi-no-uso-2",
+        "3": "https://www3.animeflv.net/ver/shigatsu-wa-kimi-no-uso-3",
+        "4": "https://www3.animeflv.net/ver/shigatsu-wa-kimi-no-uso-4",
+        "5": "https://www3.animeflv.net/ver/shigatsu-wa-kimi-no-uso-5",
+        "6": "https://www3.animeflv.net/ver/shigatsu-wa-kimi-no-uso-6",
+        "7": "https://www3.animeflv.net/ver/shigatsu-wa-kimi-no-uso-7",
+        "8": "https://www3.animeflv.net/ver/shigatsu-wa-kimi-no-uso-8",
+        "9": "https://www3.animeflv.net/ver/shigatsu-wa-kimi-no-uso-9",
+        "10": "https://www3.animeflv.net/ver/shigatsu-wa-kimi-no-uso-10",
+        "11": "https://www3.animeflv.net/ver/shigatsu-wa-kimi-no-uso-11",
+        "12": "https://www3.animeflv.net/ver/shigatsu-wa-kimi-no-uso-12"
+      }
+    },
+    {
+      "titulo": "Code Geass",
+      "titulo_original": "Code Geass: Hangyaku no Lelouch",
+      "descripcion": "Lelouch obtiene el poder de controlar a cualquiera con una orden y lidera una rebelión contra el imperio que destruyó su familia.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1575-hsmWM2ydNm1m.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1575.jpg",
+      "link": "https://www3.animeflv.net/anime/code-geass-hangyaku-no-lelouch",
+      "anio": 2006,
+      "generos": [
+        "Acción",
+        "Drama",
+        "Mecha"
+      ],
+      "episodios": 25,
+      "estado": "Finalizado",
+      "puntuacion": 8.5,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/code-geass-hangyaku-no-lelouch-1",
+        "2": "https://www3.animeflv.net/ver/code-geass-hangyaku-no-lelouch-2",
+        "3": "https://www3.animeflv.net/ver/code-geass-hangyaku-no-lelouch-3",
+        "4": "https://www3.animeflv.net/ver/code-geass-hangyaku-no-lelouch-4",
+        "5": "https://www3.animeflv.net/ver/code-geass-hangyaku-no-lelouch-5",
+        "6": "https://www3.animeflv.net/ver/code-geass-hangyaku-no-lelouch-6",
+        "7": "https://www3.animeflv.net/ver/code-geass-hangyaku-no-lelouch-7",
+        "8": "https://www3.animeflv.net/ver/code-geass-hangyaku-no-lelouch-8",
+        "9": "https://www3.animeflv.net/ver/code-geass-hangyaku-no-lelouch-9",
+        "10": "https://www3.animeflv.net/ver/code-geass-hangyaku-no-lelouch-10",
+        "11": "https://www3.animeflv.net/ver/code-geass-hangyaku-no-lelouch-11",
+        "12": "https://www3.animeflv.net/ver/code-geass-hangyaku-no-lelouch-12"
+      }
+    },
+    {
+      "titulo": "Cowboy Bebop",
+      "descripcion": "Spike y su banda de cazarrecompensas viajan por el sistema solar escapando de su pasado entre jazz, balas y nostalgia.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1-GCsPm7waJ4kS.png",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1-OquNCNB6srGe.jpg",
+      "link": "https://www3.animeflv.net/anime/cowboy-bebop",
+      "anio": 1998,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Drama"
+      ],
+      "episodios": 26,
+      "estado": "Finalizado",
+      "puntuacion": 8.6,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/cowboy-bebop-1",
+        "2": "https://www3.animeflv.net/ver/cowboy-bebop-2",
+        "3": "https://www3.animeflv.net/ver/cowboy-bebop-3",
+        "4": "https://www3.animeflv.net/ver/cowboy-bebop-4",
+        "5": "https://www3.animeflv.net/ver/cowboy-bebop-5",
+        "6": "https://www3.animeflv.net/ver/cowboy-bebop-6",
+        "7": "https://www3.animeflv.net/ver/cowboy-bebop-7",
+        "8": "https://www3.animeflv.net/ver/cowboy-bebop-8",
+        "9": "https://www3.animeflv.net/ver/cowboy-bebop-9",
+        "10": "https://www3.animeflv.net/ver/cowboy-bebop-10",
+        "11": "https://www3.animeflv.net/ver/cowboy-bebop-11",
+        "12": "https://www3.animeflv.net/ver/cowboy-bebop-12"
+      }
+    },
+    {
+      "titulo": "Hunter x Hunter",
+      "titulo_original": "HUNTER×HUNTER (2011)",
+      "descripcion": "Gon quiere encontrar a su padre y se convierte en hunter; el camino le llevará mucho más allá de lo que imaginaba.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11061-y5gsT1hoHuHw.png",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/11061-8WkkTZ6duKpq.jpg",
+      "link": "https://www3.animeflv.net/anime/hunter-x-hunter-2011",
+      "anio": 2011,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Fantasía"
+      ],
+      "episodios": 148,
+      "estado": "Finalizado",
+      "puntuacion": 8.9,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/hunter-x-hunter-2011-1",
+        "2": "https://www3.animeflv.net/ver/hunter-x-hunter-2011-2",
+        "3": "https://www3.animeflv.net/ver/hunter-x-hunter-2011-3",
+        "4": "https://www3.animeflv.net/ver/hunter-x-hunter-2011-4",
+        "5": "https://www3.animeflv.net/ver/hunter-x-hunter-2011-5",
+        "6": "https://www3.animeflv.net/ver/hunter-x-hunter-2011-6",
+        "7": "https://www3.animeflv.net/ver/hunter-x-hunter-2011-7",
+        "8": "https://www3.animeflv.net/ver/hunter-x-hunter-2011-8",
+        "9": "https://www3.animeflv.net/ver/hunter-x-hunter-2011-9",
+        "10": "https://www3.animeflv.net/ver/hunter-x-hunter-2011-10",
+        "11": "https://www3.animeflv.net/ver/hunter-x-hunter-2011-11",
+        "12": "https://www3.animeflv.net/ver/hunter-x-hunter-2011-12"
+      }
+    },
+    {
+      "titulo": "Mob Psycho 100",
+      "descripcion": "Mob es un estudiante con poderes psíquicos enormes que solo quiere llevar una vida normal. Su emoción al 100% es peligrosa.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21507-6YUSbh2m0N1p.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21507-Qx8bGsLXUgLo.jpg",
+      "link": "https://www3.animeflv.net/anime/mob-psycho-100",
+      "anio": 2016,
+      "generos": [
+        "Acción",
+        "Comedia",
+        "Drama"
+      ],
+      "episodios": 12,
+      "estado": "Finalizado",
+      "puntuacion": 8.4,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/mob-psycho-100-1",
+        "2": "https://www3.animeflv.net/ver/mob-psycho-100-2",
+        "3": "https://www3.animeflv.net/ver/mob-psycho-100-3",
+        "4": "https://www3.animeflv.net/ver/mob-psycho-100-4",
+        "5": "https://www3.animeflv.net/ver/mob-psycho-100-5",
+        "6": "https://www3.animeflv.net/ver/mob-psycho-100-6",
+        "7": "https://www3.animeflv.net/ver/mob-psycho-100-7",
+        "8": "https://www3.animeflv.net/ver/mob-psycho-100-8",
+        "9": "https://www3.animeflv.net/ver/mob-psycho-100-9",
+        "10": "https://www3.animeflv.net/ver/mob-psycho-100-10",
+        "11": "https://www3.animeflv.net/ver/mob-psycho-100-11",
+        "12": "https://www3.animeflv.net/ver/mob-psycho-100-12"
+      }
+    },
+    {
+      "titulo": "Haikyuu!!",
+      "descripcion": "Shoyo Hinata quiere llegar a lo más alto del voleibol a pesar de su baja estatura, y su rival de siempre será su mejor aliado.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20464-ooZUyBe4ptp9.png",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20464-PpYjO9cPN1gs.jpg",
+      "link": "https://www3.animeflv.net/anime/haikyuu",
+      "anio": 2014,
+      "generos": [
+        "Comedia",
+        "Drama",
+        "Deportes"
+      ],
+      "episodios": 25,
+      "estado": "Finalizado",
+      "puntuacion": 8.3,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/haikyuu-1",
+        "2": "https://www3.animeflv.net/ver/haikyuu-2",
+        "3": "https://www3.animeflv.net/ver/haikyuu-3",
+        "4": "https://www3.animeflv.net/ver/haikyuu-4",
+        "5": "https://www3.animeflv.net/ver/haikyuu-5",
+        "6": "https://www3.animeflv.net/ver/haikyuu-6",
+        "7": "https://www3.animeflv.net/ver/haikyuu-7",
+        "8": "https://www3.animeflv.net/ver/haikyuu-8",
+        "9": "https://www3.animeflv.net/ver/haikyuu-9",
+        "10": "https://www3.animeflv.net/ver/haikyuu-10",
+        "11": "https://www3.animeflv.net/ver/haikyuu-11",
+        "12": "https://www3.animeflv.net/ver/haikyuu-12"
+      }
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners",
+      "descripcion": "En Night City, el joven David se implanta tecnología ilegal y se adentra en el mundo de los edgerunners.",
+      "caratula": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx120377-ayZPoxiWt4Li.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/120377-c15oLS8CA31s.jpg",
+      "link": "https://www3.animeflv.net/anime/cyberpunk-edgerunners",
+      "anio": 2022,
+      "generos": [
+        "Acción",
+        "Drama",
+        "Psicológico"
+      ],
+      "episodios": 10,
+      "estado": "Finalizado",
+      "puntuacion": 8.5,
+      "capitulos": {
+        "1": "https://www3.animeflv.net/ver/cyberpunk-edgerunners-1",
+        "2": "https://www3.animeflv.net/ver/cyberpunk-edgerunners-2",
+        "3": "https://www3.animeflv.net/ver/cyberpunk-edgerunners-3",
+        "4": "https://www3.animeflv.net/ver/cyberpunk-edgerunners-4",
+        "5": "https://www3.animeflv.net/ver/cyberpunk-edgerunners-5",
+        "6": "https://www3.animeflv.net/ver/cyberpunk-edgerunners-6",
+        "7": "https://www3.animeflv.net/ver/cyberpunk-edgerunners-7",
+        "8": "https://www3.animeflv.net/ver/cyberpunk-edgerunners-8",
+        "9": "https://www3.animeflv.net/ver/cyberpunk-edgerunners-9",
+        "10": "https://www3.animeflv.net/ver/cyberpunk-edgerunners-10"
+      }
+    }
+  ]
+}

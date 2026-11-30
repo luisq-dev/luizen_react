@@ -1,8 +1,22 @@
 import Usuario from './usuario'
 import express from "express"
 import Serie from './serie';
+import * as catalogo from './api/database.json';
 
 const app = express();
+
+//Permite que la app móvil (y la versión web) pueda consultar la API
+app.use((req, res, next) => {
+    res.header('Access-Control-Allow-Origin', '*');
+    res.header('Access-Control-Allow-Headers', 'Content-Type');
+    res.header('Access-Control-Allow-Methods', 'GET, POST, DELETE, OPTIONS');
+
+    if (req.method === 'OPTIONS') {
+        return res.sendStatus(200);
+    }
+
+    next();
+});
 
 
 //Para abrir ficheros para los logs
@@ -202,6 +216,11 @@ app.get( "/serie/:nombreserie", ( req, res ) => {
     } else {
         res.status(400).send("Parametros Invalidos")
     }
+} );
+
+//Devuelve el catálogo completo de series que usa la app Luizen
+app.get( "/series", ( req, res ) => {
+    res.send( catalogo.series );
 } );
 
 app.get( "/holamundo", ( req, res ) => {

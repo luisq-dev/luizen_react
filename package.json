@@ -10,6 +10,7 @@
         "supertest": "^6.0.1"
     },
     "scripts": {
+        "api": "ts-node src/local.ts",
         "test": "mocha -r ts-node/register tests/**/*.spec.ts tests/**/index.spec.js",
         "coverage": "nyc --reporter=lcov --reporter=text npm run test",
         "cleantsc": "rm tests/*.js src/api/*.js",
